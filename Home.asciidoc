@@ -20,7 +20,7 @@ DiagramBlock <|-- DitaaBlock
 DiagramBlock <|-- PlantUmlBlock
 ....
 
-[,mermaid]   
+[source,mermaid]   
 ....
 erDiagram
     CUSTOMER ||--o{ ORDER : places
