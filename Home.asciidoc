@@ -8,7 +8,7 @@ It is two sentences long.
 
 NOTE: This is a note
 
-[plantuml]   
+[source,plantuml]   
 ....
 class BlockProcessor
 class DiagramBlock
